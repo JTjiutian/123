@@ -20,6 +20,7 @@
 - GitHub 集成已连接；对 `JTjiutian/123` 的仓库元数据读取成功，并确认当前账号具有 Admin/Push 权限。
 - 项目资料库第一版已初始化：`README.md`、`projects/DSH/PROJECT.md`、`STATUS.md`、`DECISIONS.md`、`TECHNICAL_ASSETS.md` 已写入 `main` 并经 GitHub 集成回读验证。
 - 第一轮跨入口资料读取测试已完成，测试入口为 DSFLASH（DeepSeek 官方付费 API）、OpenCode ACP Agent、豆包（豆姐）。三方均自报成功读取必读文件并完成回传；主 Agent 比对报告见 [READ_TEST_01_REPORT.md](READ_TEST_01_REPORT.md)。
+- 工作区级协作规则第一版已建立：根目录 `WORKSPACE_PROTOCOL.md` 明确跨聊天读取、项目识别、资料写回、证据标记、权限和安全规则；`PROJECT_INDEX.md` 建立项目导航；`README.md` 已接入统一入口。以上文件已通过 GitHub 集成回读验证。
 
 ## 当前进行中
 
