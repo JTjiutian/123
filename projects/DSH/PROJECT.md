@@ -33,14 +33,14 @@ DSH 是现有技术资产和重要候选运行环境，但**尚未决定它必�
 | Electron | 44.7.0（历史档案值，待本机复核） |
 | Node.js | 24.21.0（历史档案值） |
 | OpenCode | 2.4.5（历史档案值） |
-| DSH 安装目录 | `E:\\RJ\\DSH` |
-| DSH_HOME | `C:\\Users\\Dong\\.dsh` |
+| DSH 安装目录 | `E:\RJ\DSH` |
+| DSH_HOME | `C:\Users\Dong\.dsh` |
 | Profile | `desktop` |
 | DSH 本地服务 | `127.0.0.1:11333`（历史档案值） |
 | OpenCode 服务 | `127.0.0.1:28894`（历史档案值） |
 | ACP 服务 | `127.0.0.1:13189`（历史档案值） |
 
-**路径纠错：** 正确的 DSH_HOME 记录为 `C:\\Users\\Dong\\.dsh`。不要误写为 `C:\\Users\\Dong.dsh`；后者此前已明确确认不存在。
+**路径纠错：** 正确的 DSH_HOME 记录为 `C:\Users\Dong\.dsh`。不要误写为 `C:\Users\Dong.dsh`；后者此前已明确确认不存在。
 
 ## 4. 项目边界与原则
 
