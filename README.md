@@ -17,6 +17,7 @@
 - [DSH 当前状态](projects/DSH/STATUS.md)
 - [DSH 重要决策](projects/DSH/DECISIONS.md)
 - [DSH 已有技术资产](projects/DSH/TECHNICAL_ASSETS.md)
+- [第一轮跨 Agent 资料读取测试报告](projects/DSH/READ_TEST_01_REPORT.md)
 
 ## 主 Agent 与协作方式
 
