@@ -2,7 +2,7 @@
 
 - 创建日期：2026-12-09
 - 测试类型：只读、独立回答
-- 目标入口：DSH 原生模型、一个 ACP 接入 Agent、豆包
+- 目标入口：DS（DeepSeek 官方付费 API）、一个 ACP 接入 Agent、豆包
 - 资料库：`https://github.com/JTjiutian/123`
 
 ## 1. 测试目的
