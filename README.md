@@ -29,7 +29,7 @@
 
 ## 独立技术事件记录
 
-- [豆包桌面客户端 GCU / Computer Use 故障事件（2026-12-09）](records/technical-events/2026-12-09-DOUBAO-GCU.md)：独立技术事件，排查已结案，根因未定位；不归入 DSH，也未建立 Doubao 项目。
+- [豆包桌面客户端 GCU / Computer Use 故障事件（2026-12-09）](records/technical-events/2026-12-09-DOUBAO-GCU.md)：独立技术事件，排查已结案，根因未定位；不归入 DSH，也未建立 Doubao 项目。\n- [Qwen3.5 9B 与 Microsoft Edge 网页翻译对照（2026-12-10）](records/translation/2026-12-10-QWEN35-MICROSOFT-COMPARISON.md)：保留阶段性质量差异、共同风险和接口/性能结论，不作为永久模型排名。
 
 ## 项目入口
 
