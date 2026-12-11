@@ -103,3 +103,33 @@
 - Remote 基础测试的具体步骤与返回。
 - ACP 接入和各 Agent 注册的配置/验收证据。
 - `dsh-preset-tool-guard 0.1.2` 完整验收报告（包括完整测试矩阵、时间与日志）。
+
+## 9. DSH 原生 Agent：推理联网与日常聊天
+
+- 记录日期：2026-12-11
+- 关系：两个独立的 DSH 原生 preset；「日常聊天」以当前生效的「推理联网」为基底派生。它们不是同一个 Agent 的模式切换，也不是 ACP Agent。
+- 名称与内部 ID：
+  - 「推理联网」→ `reasoning-web`
+  - 「日常聊天」→ `daily-chat`
+- 使用约定：日常对话中用户说「推理联网」或「日常聊天」，通常是在指对应 Agent；涉及配置、日志、脚本、白名单或精确定位时，使用内部 ID，避免显示名与 ID 混淆。
+
+### reasoning-web（推理联网）
+
+- 原生 DSH preset，内部 ID：`reasoning-web`。
+- 通过 `dsh-preset-tool-guard 0.1.2` 的 allowlist 限制工具范围；已验证白名单为 `web_search`、`web_fetch`、`ask_user_question`。
+- 既有提示词和工具配置作为本次派生 Agent 的基底；本次核对证明创建 daily-chat 前后原版未变。
+
+### daily-chat（日常聊天）
+
+- 内部 ID：`daily-chat`；显示名：「日常聊天」；preset order：9。
+- 配置位置：DSH desktop profile 的 `cordis.patch.yml`，独立新增 `preset-daily-chat` 条目；tool-guard 中独立新增 `allowlists.daily-chat`。
+- 创建日期：2026-12-11。创建前备份文件名：`cordis.patch.yml.bak-20261211-201800-before-daily-chat`。
+- 派生基底：创建时本机当前生效的 `reasoning-web`，不是 `standard-plus`。
+- 提示词策略：只替换 persona 前缀/交互策略，使默认行为转为自然日常对话；普通交流不默认进入研究流程、不强制套报告结构、不无必要联网。保留主动思考、质疑和按需深度研究；用户明确要求查询、核实或研究，或问题涉及实时/重要事实时，仍可联网。
+- 配置继承：`persona`、`time-context`、`tool-web`（`fetch: true`、搜索超时 60 秒）、`tool-ask-user`、compaction 组及其阈值均与 reasoning-web 一致。工具白名单同为 `web_search`、`web_fetch`、`ask_user_question`。没有新增文件读写、命令执行、子 Agent 等工具。
+- 静态验收（豆包执行报告，2026-12-11）：YAML 解析和 DSH 官方 patch 校验脚本通过；新 preset 与白名单结构有效。
+- 原版隔离核验（只读）：对创建前备份与当前配置进行 js-yaml 结构化比较，`reasoning-web.config` 深比较为全等、字段差异 0；原始 preset 文本块 62 行逐字符全等；reasoning-web 白名单完全不变。比较曾出现的 False 是截取范围包含新增 daily-chat 条目造成的假阳性，不是原版被修改。
+- 默认项：执行报告称 `selectedDefault` 仍为 `reasoning-web`，默认模型仍为 `google / gemini-3.5-flash`；本次没有修改默认 Agent 或其他 Agent。
+- 运行时状态：创建时未重启 DSH，因此当时新 preset 尚未加载；后续用户进行了实际对话测试，并反馈「没啥问题」。未提供逐条对话记录或运行日志，故记录为**用户反馈的初步运行验收通过**，不等同于独立复核全部工具调用和日志。
+- 验收范围：日常交流自然度与按需研究能力已获用户初步认可；联网搜索/网页读取的完整运行时回归证据、tool-guard 对 daily-chat 的运行时日志证据未归档。若后续出现工具调用问题，再针对性复核，不预先重复审计。
+- 安全边界：本次仅新增 preset 和对应白名单，不修改原版 reasoning-web，不修改默认 Agent，不改其他 Agent/插件/全局配置；未安装或卸载插件，未执行 DSH 重启，未写入本机以外的配置。
