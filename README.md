@@ -5,6 +5,7 @@
 ## 全局协作入口
 
 - [工作区使用与跨聊天协作协议](WORKSPACE_PROTOCOL.md)：所有项目和 Agent 通用的读取、项目识别、写回、权限、安全及交接规则。
+- [AI 资源使用效率原则](AI_RESOURCE_EFFICIENCY.md)：工作流路由、工程配置、Agent 提示词与上下文三层协同优化，以及主 Agent 的执行纪律。
 - [项目索引](PROJECT_INDEX.md)：当前登记的项目、项目目录和资料入口。
 
 ## 接手持续项目的读取顺序
