@@ -31,7 +31,12 @@ DSH Desktop / Profile
 | `dsh-prompt-inject` | 第三方 DSH 插件；[上游仓库](https://github.com/379385796-sys/dsh-prompt-inject) | 0.1.8 | 将独立模板按 preset 注入 system prompt | 隔离验收通过；正式 Profile 已安装；用户目视确认设置页正常 |
 | `dsh-preset-tool-guard` | 第三方 DSH 插件 | 0.1.2 | 当前环境中控制 `reasoning-web` 工具范围 | 已正式验收；不是已证实的 Lead 提示词注入直接依赖 |
 
-## 3. dsh-prompt-inject@0.1.8 验收摘要
+## 3. Lead 提示词交付物
+
+- 当前基线正文单独归档于 [PROMPT_LEAD_V0.3.md](PROMPT_LEAD_V0.3.md)，作为可回读、可比较和可回退的提示词文本。
+- 该文件只保存 Lead 专属提示词正文，不包含 DSH 运行时框架指令、模型信息或工具说明；完整 system prompt 会由运行环境和多个组件共同组装。
+
+## 4. dsh-prompt-inject@0.1.8 验收摘要
 
 ### 隔离环境验收（2026-12-15）
 
@@ -53,10 +58,10 @@ DSH Desktop / Profile
 - 安装包：`H:\AI\工作区\默认\_prompt-inject-qa\dsh-prompt-inject-0.1.8.tgz`。
 - 安装包 SHA-256 与隔离验收包一致。
 - 安装阶段 `cordis.patch.yml` 与安装前备份逐字节一致；未修改原生 preset 声明。
-- 正式配置暂不配置全局 `presetSelections` 以外的默认模板；Lead V0.3 部署后仅 Lead 绑定模板，其余已列 preset 映射为 none。
+- 全局 `activeTemplate` 为空，未启用全局默认模板；通过 `presetSelections` 仅将 `lead` 绑定到 Lead V0.3，其余已列 preset 映射为 `none`。
 - 正式运行态 `settings/describe` 未直接取得；隔离环境同版本证据可作参考，不能冒充正式 Profile 运行态 RPC 实测。
 
-## 4. 重要维护风险
+## 5. 重要维护风险
 
 ### 4.1 本地 file: dependency
 
@@ -81,7 +86,7 @@ DSH、preset 插件和提示词注入插件分别升级时，可能影响：
 
 升级后应按实际变更范围做针对性回归，不要默认单个插件加载成功就代表整条链路正常。
 
-## 5. 不应重复的工作
+## 6. 不应重复的工作
 
 - 不要在没有环境变化或回归迹象时，重新从零评估 `dsh-prompt-inject@0.1.8` 的隔离安装、marker 注入和卸载基础测试。
 - 不要为了注入 Lead 提示词而重声明整套原生 Lead preset；此前评估认为维护成本高且容易丢失原生插件行。
