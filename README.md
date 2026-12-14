@@ -31,7 +31,7 @@
 
 1. **项目资料是连续性基础。** 新聊天应读取对应项目资料；聊天记录和模型摘要只用于定位，不能代替项目原始资料。
 2. **以项目档案为状态基准。** 聊天中的临时建议不能自动覆盖已确认事实或决定；存在冲突时先指出来源并核实。
-3. **区分证据等级。** 明确标注已实测、已确认、历史记录、推断和待核实；不得把推断写成事实。
+3. **区分证据等级。** 明确标注已实测、已确认、历史记录、推断和待核实；不得把推断当事实。
 4. **保留已有成果。** 新任务先检查项目状态、技术资产和验收记录，避免重复实施已完成工作。
 5. **只沉淀有持续价值的信息。** 项目目标写入 `PROJECT.md`，进度写入 `STATUS.md`，已采纳决定写入 `DECISIONS.md`，验证过的技术成果写入 `TECHNICAL_ASSETS.md`；详细材料按需单独归档。
 6. **权限分离。** 读取权限不等于写入授权。当前试点由主 Agent 负责正式写入，其他 Agent 默认提交结果或修改建议；本机配置、软件、服务、数据或外部账户操作仍须单独明确授权。
@@ -52,6 +52,13 @@
 - [已有技术资产](projects/DSH/TECHNICAL_ASSETS.md)
 - [第一轮跨 Agent 资料读取测试任务书](projects/DSH/AGENT_READ_TEST.md)
 - [第一轮跨 Agent 资料读取报告](projects/DSH/READ_TEST_01_REPORT.md)
+
+### 破墙计划：Lead Agent 与多 Agent 协作方法
+
+- [项目目标与边界](projects/BREAKWALL/PROJECT.md)
+- [当前状态与观察事项](projects/BREAKWALL/STATUS.md)
+- [重要决策](projects/BREAKWALL/DECISIONS.md)
+- [技术资产与插件台账](projects/BREAKWALL/TECHNICAL_ASSETS.md)
 
 其他项目只有在达到持续管理需要时才登记；未登记不代表不存在，也不代表应归入 DSH。具体判断标准见 [工作区协议](WORKSPACE_PROTOCOL.md)。
 
