@@ -146,3 +146,15 @@
 - 运行时状态：创建时未重启 DSH，因此当时新 preset 尚未加载；后续用户进行了实际对话测试，并反馈「没啥问题」。未提供逐条对话记录或运行日志，故记录为**用户反馈的初步运行验收通过**，不等同于独立复核全部工具调用和日志。
 - 验收范围：日常交流自然度与按需研究能力已获用户初步认可；联网搜索/网页读取的完整运行时回归证据、tool-guard 对 daily-chat 的运行时日志证据未归档。若后续出现工具调用问题，再针对性复核，不预先重复审计。
 - 安全边界：本次仅新增 preset 和对应白名单，不修改原版 reasoning-web，不修改默认 Agent，不改其他 Agent/插件/全局配置；未安装或卸载插件，未执行 DSH 重启，未写入本机以外的配置。
+
+## 10. System Prompt 组装与上下文作用域
+
+- 调查日期：2026-12-14。
+- 调查方式：对本机 DSH 插件包、宿主 bundle 和相关源码进行只读检查；通过 `dsh-context 0.93.0` 查看会话请求重建视图。该视图不是 HTTP 抓包。
+- `dsh-context` 是观察/展示工具，不是 System Prompt 注入源。它显示的 system prompt 来源标记较粗，不能仅凭其展示结果判断每段文本由哪个插件注入。
+- DSH 的 System Prompt 由平台模板及多个插件/组件贡献的 section 组装，不应将整段内容视为单一 preset persona，也不应将所有上下文都归因于模型服务端。
+- `dsh-harness-dev-context` 由 DSH Web App bundle 全局挂载；源码检查确认其向 System Prompt 添加 `harness:source`、`app:web-surface` 等内容，并提供对应 runtime context。检查到的插件实现没有 preset 级启用/禁用配置，也没有可用于按 Agent 关闭它的现成配置项。
+- 源码中的作用域合并机制支持 scoped layer 以同名 section/context 覆盖 global layer；但本次没有实现或运行验证 shadow 插件，因此这只是源码机制结论，不代表按 Agent 屏蔽已在当前环境中可用。
+- 本次调查未确认实际 HTTP request body 是否与本地重建视图逐字一致，也未确认模型服务端是否另行添加隐藏提示词。
+- 证据边界：以上结论限于本次检查到的本机 DSH 版本、插件包和 bundle；升级或宿主实现变化后应重新核验。未将字符数统计、单次会话快照或未经验证的优化方案作为稳定技术资产。
+
