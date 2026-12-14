@@ -1,7 +1,7 @@
 # 项目索引
 
-- 版本：V1.0
-- 更新日期：2026-12-09
+- 版本：V1.1
+- 更新日期：2026-12-15
 - 用途：帮助新聊天和不同 Agent 判断项目归属、找到权威资料入口。
 - 维护原则：本索引是导航页；各项目的具体事实和进度以对应项目文件为准。
 
@@ -10,6 +10,7 @@
 | 项目代号 | 项目名称 | 当前状态 | 项目目录 | 首要入口 |
 |---|---|---|---|---|
 | DSH | 个人 AI 工作平台 / DSH | 进行中；当前优先建设跨模型项目协作底座 | `projects/DSH/` | [项目基准](projects/DSH/PROJECT.md) · [当前状态](projects/DSH/STATUS.md) |
+| BREAKWALL | 破墙计划：Lead Agent 与多 Agent 协作方法 | 进行中；Lead V0.3 已部署，进入真实任务观察期 | `projects/BREAKWALL/` | [项目目标](projects/BREAKWALL/PROJECT.md) · [当前状态](projects/BREAKWALL/STATUS.md) |
 
 DSH 项目内部资料：
 
@@ -20,13 +21,21 @@ DSH 项目内部资料：
 - [AGENT_READ_TEST.md](projects/DSH/AGENT_READ_TEST.md)：第一轮跨入口资料读取测试任务书。
 - [READ_TEST_01_REPORT.md](projects/DSH/READ_TEST_01_REPORT.md)：第一轮跨入口资料读取比对报告。
 
+破墙计划项目资料：
+
+- [PROJECT.md](projects/BREAKWALL/PROJECT.md)：项目目标、范围、原则和边界。
+- [STATUS.md](projects/BREAKWALL/STATUS.md)：Lead V0.3 部署状态、真实任务观察样本、待观察事项。
+- [DECISIONS.md](projects/BREAKWALL/DECISIONS.md)：阶段基线与提示词设计决定。
+- [TECHNICAL_ASSETS.md](projects/BREAKWALL/TECHNICAL_ASSETS.md)：原生能力、插件组合、版本、验收证据与维护风险。
+
 ## 2. 尚未登记的并行工作
 
-截至本索引更新时，本仓库只正式登记了 DSH 项目。其他聊天中可能正在处理独立问题、短期任务或尚未归档的工作；**未登记不等于不存在，也不代表它们属于 DSH**。
+截至本索引更新时，本仓库已正式登记 DSH 与破墙计划。其他聊天中可能正在处理独立问题、短期任务或尚未归档的工作；未登记不等于不存在，也不代表它们属于 DSH 或破墙计划。
 
 对新任务应先判断其实际归属：
 
-- 若它是 DSH 技术、配置或平台协作工作，归入 DSH。
+- 若它是 DSH 平台自身的技术、配置或协作底座工作，归入 DSH。
+- 若它属于 Lead 行为方法、多 Agent 协作方式、提示词和相关插件组合的持续研究，归入破墙计划。
 - 若它属于另一个已有项目，使用该项目自己的目录和状态。
 - 若它只是一次性小问题，且没有跨聊天连续性或长期复用价值，不必立即新建项目。
 - 若它开始跨多个聊天推进，形成独立交付物、决策或持续待办，再按 `WORKSPACE_PROTOCOL.md` 登记为独立项目。
