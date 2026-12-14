@@ -27,6 +27,7 @@ DSH 项目内部资料：
 - [STATUS.md](projects/BREAKWALL/STATUS.md)：Lead V0.3 部署状态、真实任务观察样本、待观察事项。
 - [DECISIONS.md](projects/BREAKWALL/DECISIONS.md)：阶段基线与提示词设计决定。
 - [TECHNICAL_ASSETS.md](projects/BREAKWALL/TECHNICAL_ASSETS.md)：原生能力、插件组合、版本、验收证据与维护风险。
+- [PROMPT_LEAD_V0.3.md](projects/BREAKWALL/PROMPT_LEAD_V0.3.md)：当前已部署的 Lead 提示词正文。
 
 ## 2. 尚未登记的并行工作
 
