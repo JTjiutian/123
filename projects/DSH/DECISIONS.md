@@ -34,3 +34,15 @@
 - 用户本机配置、插件、服务和数据的变更必须获得明确授权。
 - 项目资料应区分实测事实、历史记录、推断和待核实事项。
 - 提示词先形成平台无关的最小规范，避免过早绑定某个平台。
+
+## 2026-12-14：保留全局 Harness Dev Context
+
+**决策：** 保持 `dsh-harness-dev-context` 当前全局挂载状态；不全局禁用，也不为 `daily-chat` 新增 shadow 插件。
+
+**依据：**
+- 本次源码检查未发现按 Preset / Agent 独立禁用该组件的现成配置项。
+- 该组件由 DSH Web App bundle 全局挂载；全局禁用会影响其他 Agent，而不只是 `daily-chat`。
+- 虽然源码中的 scoped layer 支持同名 section/context 覆盖 global layer，但当前没有已验证可用的 shadow 插件实现。为有限的上下文节省引入新插件，会增加维护成本和全局行为风险。
+
+**重新评估条件：** DSH 原生提供按 Preset / Agent 控制该组件的能力，或后续有明确、可验证的功能收益时，再评估是否调整。实际 HTTP body 与服务端隐藏提示词不在本次已确认范围内。
+
