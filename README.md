@@ -59,6 +59,7 @@
 - [当前状态与观察事项](projects/BREAKWALL/STATUS.md)
 - [重要决策](projects/BREAKWALL/DECISIONS.md)
 - [技术资产与插件台账](projects/BREAKWALL/TECHNICAL_ASSETS.md)
+- [Lead 提示词 V0.3 正文](projects/BREAKWALL/PROMPT_LEAD_V0.3.md)
 
 其他项目只有在达到持续管理需要时才登记；未登记不代表不存在，也不代表应归入 DSH。具体判断标准见 [工作区协议](WORKSPACE_PROTOCOL.md)。
 
