@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-16
 - 用途：记录当前项目实际使用的原生能力、第三方插件、版本、职责、证据和维护风险。
-- 证据边界：版本和配置状态来自用户提供的部署/验收报告及当前项目档案；除明确标注外，本次未重新读取本机文件或核验 GitHub 上游最新版本。
+- 证据边界：版本和配置状态来自用户提供的部署/验收报告及当前项目档案；本次 V0.4 手动部署状态由用户确认，未直接读取 DSH 本机配置或核验新会话运行态。
 
 ## 1. 当前组合关系
 
@@ -17,10 +17,10 @@ DSH Desktop / Profile
   └─ dsh-prompt-inject@0.1.8
        ├─ 使用 DSH 原生 systemPrompt.section 扩展点
        ├─ 通过 presetSelections 按 preset ID 选择模板
-       └─ 仅 lead → 破墙计划-Lead（当前部署基线 V0.3）
+       └─ 仅 lead → 破墙计划-Lead（当前内容 V0.4；手动部署由用户确认）
 ```
 
-`dsh-preset-tool-guard@0.1.2` 是当前 DSH 环境中的相关插件，但现有证据只确认其对 `reasoning-web` 的工具范围控制；没有证据证明它是 Lead V0.3 注入链路的直接依赖。
+`dsh-preset-tool-guard@0.1.2` 是当前 DSH 环境中的相关插件，但现有证据只确认其对 `reasoning-web` 的工具范围控制；没有证据证明它是 Lead 提示词注入链路的直接依赖。
 
 ## 2. 插件 / 组件清单
 
@@ -33,8 +33,8 @@ DSH Desktop / Profile
 
 ## 3. Lead 提示词交付物
 
-- 当前部署基线正文：[PROMPT_LEAD_V0.3.md](PROMPT_LEAD_V0.3.md)。该版本于 2026-12-15 部署，继续保留为可回读、可比较和可回退的历史基线。
-- 新的候选修订稿：[PROMPT_LEAD_V0.4_CANDIDATE.md](PROMPT_LEAD_V0.4_CANDIDATE.md)。该文件仅为待评估候选稿，尚未部署，不代表 DSH 当前运行内容。
+- 当前提示词正文：[PROMPT_LEAD_V0.4_CANDIDATE.md](PROMPT_LEAD_V0.4_CANDIDATE.md)。文件名保留 CANDIDATE 是版本归档时的名称；用户已确认将其正文手动粘贴并保存到 Lead 模板，按用户报告记录为当前内容。新会话运行态尚未独立核验。
+- 回退基线：[PROMPT_LEAD_V0.3.md](PROMPT_LEAD_V0.3.md)。该版本于 2026-12-15 部署，保留为历史版本和回退参考。
 - 两份文件只保存 Lead 专属提示词正文及版本状态，不包含 DSH 运行时框架指令、模型固定身份信息或工具说明；完整 system prompt 由运行环境和多个组件共同组装。
 
 ## 4. dsh-prompt-inject@0.1.8 验收摘要
@@ -51,7 +51,7 @@ DSH Desktop / Profile
 - 正式 Profile 对照哈希未改变。
 - 设置页 GUI 视觉检查最初未完成；后续用户目视确认正式设置页正常显示。
 
-### 正式 Profile 安装与部署（2026-12-15）
+### 正式 Profile 安装与 V0.3 部署（2026-12-15）
 
 - 正式 Profile：`C:\Users\Dong\.dsh\profiles\desktop`。
 - 安装版本：`dsh-prompt-inject@0.1.8`。
@@ -59,7 +59,7 @@ DSH Desktop / Profile
 - 安装包：`H:\AI\工作区\默认\_prompt-inject-qa\dsh-prompt-inject-0.1.8.tgz`。
 - 安装包 SHA-256 与隔离验收包一致。
 - 安装阶段 `cordis.patch.yml` 与安装前备份逐字节一致；未修改原生 preset 声明。
-- 全局 `activeTemplate` 为空，未启用全局默认模板；通过 `presetSelections` 仅将 `lead` 绑定到 Lead V0.3，其余已列 preset 映射为 `none`。
+- 全局 `activeTemplate` 为空，未启用全局默认模板；通过 `presetSelections` 仅将 `lead` 绑定到 Lead 模板，其余已列 preset 映射为 `none`。
 - 正式运行态 `settings/describe` 未直接取得；隔离环境同版本证据可作参考，不能冒充正式 Profile 运行态 RPC 实测。
 
 ## 5. 重要维护风险
