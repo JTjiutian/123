@@ -1,6 +1,6 @@
 # 破墙计划技术资产与插件台账
 
-- 更新日期：2026-12-15
+- 更新日期：2026-12-16
 - 用途：记录当前项目实际使用的原生能力、第三方插件、版本、职责、证据和维护风险。
 - 证据边界：版本和配置状态来自用户提供的部署/验收报告及当前项目档案；除明确标注外，本次未重新读取本机文件或核验 GitHub 上游最新版本。
 
@@ -17,7 +17,7 @@ DSH Desktop / Profile
   └─ dsh-prompt-inject@0.1.8
        ├─ 使用 DSH 原生 systemPrompt.section 扩展点
        ├─ 通过 presetSelections 按 preset ID 选择模板
-       └─ 仅 lead → 破墙计划-Lead（V0.3）
+       └─ 仅 lead → 破墙计划-Lead（当前部署基线 V0.3）
 ```
 
 `dsh-preset-tool-guard@0.1.2` 是当前 DSH 环境中的相关插件，但现有证据只确认其对 `reasoning-web` 的工具范围控制；没有证据证明它是 Lead V0.3 注入链路的直接依赖。
@@ -33,8 +33,9 @@ DSH Desktop / Profile
 
 ## 3. Lead 提示词交付物
 
-- 当前基线正文单独归档于 [PROMPT_LEAD_V0.3.md](PROMPT_LEAD_V0.3.md)，作为可回读、可比较和可回退的提示词文本。
-- 该文件只保存 Lead 专属提示词正文，不包含 DSH 运行时框架指令、模型信息或工具说明；完整 system prompt 会由运行环境和多个组件共同组装。
+- 当前部署基线正文：[PROMPT_LEAD_V0.3.md](PROMPT_LEAD_V0.3.md)。该版本于 2026-12-15 部署，继续保留为可回读、可比较和可回退的历史基线。
+- 新的候选修订稿：[PROMPT_LEAD_V0.4_CANDIDATE.md](PROMPT_LEAD_V0.4_CANDIDATE.md)。该文件仅为待评估候选稿，尚未部署，不代表 DSH 当前运行内容。
+- 两份文件只保存 Lead 专属提示词正文及版本状态，不包含 DSH 运行时框架指令、模型固定身份信息或工具说明；完整 system prompt 由运行环境和多个组件共同组装。
 
 ## 4. dsh-prompt-inject@0.1.8 验收摘要
 
@@ -63,7 +64,7 @@ DSH Desktop / Profile
 
 ## 5. 重要维护风险
 
-### 4.1 本地 file: dependency
+### 5.1 本地 file: dependency
 
 正式 Profile 的 dependency 记录使用本机 TGZ 的 `file:` 路径：
 
@@ -71,11 +72,11 @@ DSH Desktop / Profile
 
 若迁移或清理该目录，本地依赖路径可能失效。后续迁移时应先检查并处理 dependency 引用；可评估改为固定 npm 版本引用，但当前没有执行此变更。
 
-### 4.2 插件卸载后的配置残留
+### 5.2 插件卸载后的配置残留
 
 隔离验收发现，卸载插件不会自动清理 `cordis.patch.yml` 中由 configEditor 写入的 override 行。Loader 会忽略残留，因此卸载后无运行时效果；若要彻底清理，需人工删除对应配置块。清理前必须备份并核对范围。
 
-### 4.3 多组件组合兼容性
+### 5.3 多组件组合兼容性
 
 DSH、preset 插件和提示词注入插件分别升级时，可能影响：
 - 原生 preset ID 或选择机制；
