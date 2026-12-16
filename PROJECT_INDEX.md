@@ -5,7 +5,14 @@
 - 用途：帮助新聊天和不同 Agent 判断项目归属、找到权威资料入口。
 - 维护原则：本索引是导航页；各项目的具体事实和进度以对应项目文件为准。
 
-## 1. 已登记项目
+## 1. 工作区级共识与协议
+
+- [README.md](README.md)：工作区入口与启动指引。
+- [WORKSPACE_PROTOCOL.md](WORKSPACE_PROTOCOL.md)：项目资料读取、维护、写入权限和安全规则。
+- [AGENT_COLLABORATION.md](AGENT_COLLABORATION.md)：战略主 Agent、执行主 Agent、用户决策权及跨平台协作边界。
+- [AI_RESOURCE_EFFICIENCY.md](AI_RESOURCE_EFFICIENCY.md)：模型、工具、上下文与 Agent 资源使用原则。
+
+## 2. 已登记项目
 
 | 项目代号 | 项目名称 | 当前状态 | 项目目录 | 首要入口 |
 |---|---|---|---|---|
@@ -29,7 +36,7 @@ DSH 项目内部资料：
 - [TECHNICAL_ASSETS.md](projects/BREAKWALL/TECHNICAL_ASSETS.md)：原生能力、插件组合、版本、验收证据与维护风险。
 - [PROMPT_LEAD_V0.3.md](projects/BREAKWALL/PROMPT_LEAD_V0.3.md)：当前已部署的 Lead 提示词正文。
 
-## 2. 尚未登记的并行工作
+## 3. 尚未登记的并行工作
 
 截至本索引更新时，本仓库已正式登记 DSH 与破墙计划。其他聊天中可能正在处理独立问题、短期任务或尚未归档的工作；未登记不等于不存在，也不代表它们属于 DSH 或破墙计划。
 
@@ -43,7 +50,7 @@ DSH 项目内部资料：
 
 不要仅因为多个任务使用同一个模型、Agent、软件或聊天窗口，就把它们合并成同一项目。
 
-## 3. 新项目登记规范
+## 4. 新项目登记规范
 
 新项目建立后，在本索引新增一行，至少写明：
 
@@ -54,6 +61,6 @@ DSH 项目内部资料：
 
 项目状态细节只在对应项目的 `STATUS.md` 维护。本索引只保留导航所需信息，避免复制多份进度造成不一致。
 
-## 4. 使用提醒
+## 5. 使用提醒
 
-新聊天或新 Agent 接手持续项目时，应先阅读根目录 `README.md`、`WORKSPACE_PROTOCOL.md` 和本索引，再读取目标项目资料。若项目未登记、目录不存在或资料不足，应明确报告缺口；不得凭空补造项目历史。
+新聊天或新 Agent 接手持续项目时，应先阅读根目录 `README.md`、`WORKSPACE_PROTOCOL.md`、`AGENT_COLLABORATION.md`、`AI_RESOURCE_EFFICIENCY.md` 和本索引，再读取目标项目资料。若项目未登记、目录不存在或资料不足，应明确报告缺口；不得凭空补造项目历史。
