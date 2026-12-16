@@ -1,7 +1,7 @@
 # 项目索引
 
-- 版本：V1.3
-- 更新日期：2026-12-16
+- 版本：V1.4
+- 更新日期：2026-12-17
 - 用途：帮助新聊天和不同 Agent 判断项目归属、找到权威资料入口。
 - 维护原则：本索引是导航页；各项目的具体事实和进度以对应项目文件为准。
 
@@ -10,6 +10,7 @@
 - [README.md](README.md)：工作区入口与启动指引。
 - [WORKSPACE_PROTOCOL.md](WORKSPACE_PROTOCOL.md)：项目资料读取、维护、写入权限和安全规则。
 - [AGENT_COLLABORATION.md](AGENT_COLLABORATION.md)：战略主 Agent、执行主 Agent、用户决策权及跨平台协作边界。
+- [ABOUT_ME.md](ABOUT_ME.md)：用户个人画像，提供用户背景、思考方式和沟通偏好等上下文；属于工作区级用户资料，不是独立项目。
 - [AI_RESOURCE_EFFICIENCY.md](AI_RESOURCE_EFFICIENCY.md)：模型、工具、上下文与 Agent 资源使用原则。
 
 ## 2. 已登记项目
