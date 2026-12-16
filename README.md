@@ -18,7 +18,7 @@
 
 - [工作区使用与跨聊天协作协议](WORKSPACE_PROTOCOL.md)：所有项目和 Agent 通用的读取、项目识别、写回、权限、安全及资料维护规则。
 - [Agent 角色与协作共识](AGENT_COLLABORATION.md)：平台无关地定义战略主 Agent、执行主 Agent、用户决策权及跨平台协作边界。
-- [AI 资源使用效率原则](AI_RESOURCE_EFFICIENCY.md)：工作流路由、工程配置、Agent 提示词与上下文三层协同优化，以及主 Agent 的执行纪律。
+- [AI 资源使用效率原则](AI_RESOURCE_EFFICIENCY.md)：工作流路由、工程配置、Agent 提示词与上下文优化，以及战略主 Agent、执行主 Agent 的资源使用责任。
 - [项目索引](PROJECT_INDEX.md)：当前登记的项目、项目目录和资料入口。
 
 ## 接手持续项目的读取顺序
