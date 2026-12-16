@@ -1,7 +1,7 @@
 # 破墙计划（BREAKWALL）项目说明
 
 - 建档日期：2026-12-15
-- 状态：进行中；Lead V0.3 已部署，进入真实任务观察期
+- 状态：进行中；Lead V0.4 已由用户手动部署，进入真实任务观察期
 - 关联项目：DSH（当前主要验证环境，但不构成平台锁定）
 
 ## 1. 项目目标
@@ -42,10 +42,11 @@
 
 ## 5. 当前项目基线
 
-- Lead 提示词：V0.3，已部署到 DSH 正式 Desktop Profile。
+- **Lead 提示词：V0.4，用户于 2026-12-16 确认手动粘贴并保存。** 新建会话中的最终运行提示词尚未独立核验。
+- **回退版本：V0.3**，保留此前部署正文与记录。
 - 注入方式：第三方插件 `dsh-prompt-inject@0.1.8`，通过 preset 选择将模板仅绑定到 `lead`。
 - 原生角色：`lead`、`worker`、`reader`，来自 `dsh-subagent-preset-select@1.9.0`。
-- 当前策略：仅 Lead 使用「破墙计划-Lead」模板；Worker、Reader、standard、cordis、acp、reasoning-web、daily-chat 等映射为 none；未启用全局默认模板。
+- 当前策略：仅 Lead 使用「破墙计划-Lead」模板；Worker、Reader、standard、cordis、acp、reasoning-web、daily-chat 等映射为 none；未启用全局默认模板。该映射沿用此前部署记录，本次未修改插件配置。
 - 详细配置、证据等级和插件风险见 `STATUS.md` 与 `TECHNICAL_ASSETS.md`。
 
 ## 6. 成功标准
