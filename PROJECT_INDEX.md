@@ -18,7 +18,7 @@
 | 项目代号 | 项目名称 | 当前状态 | 项目目录 | 首要入口 |
 |---|---|---|---|---|
 | DSH | 个人 AI 工作平台 / DSH | 进行中；当前优先建设跨模型项目协作底座 | `projects/DSH/` | [项目基准](projects/DSH/PROJECT.md) · [当前状态](projects/DSH/STATUS.md) |
-| BREAKWALL | 破墙计划：Lead Agent 与多 Agent 协作方法 | 进行中；Lead V0.4 仍为当前部署版，V0.5 修订草案待审阅 | `projects/BREAKWALL/` | [项目目标](projects/BREAKWALL/PROJECT.md) · [当前状态](projects/BREAKWALL/STATUS.md) |
+| BREAKWALL | 破墙计划：Lead Agent 与多 Agent 协作方法 | 进行中；用户已确认修改 Lead V0.5，进入实际使用观察期 | `projects/BREAKWALL/` | [项目目标](projects/BREAKWALL/PROJECT.md) · [当前状态](projects/BREAKWALL/STATUS.md) |
 
 DSH 项目内部资料：
 
@@ -32,11 +32,11 @@ DSH 项目内部资料：
 破墙计划项目资料：
 
 - [PROJECT.md](projects/BREAKWALL/PROJECT.md)：项目目标、范围、原则和边界。
-- [STATUS.md](projects/BREAKWALL/STATUS.md)：Lead 当前部署版本、V0.5 草案状态、真实任务观察样本和待观察事项。
+- [STATUS.md](projects/BREAKWALL/STATUS.md)：Lead 当前版本、部署证据、真实任务观察样本和待观察事项。
 - [DECISIONS.md](projects/BREAKWALL/DECISIONS.md)：阶段基线与提示词设计决定。
 - [TECHNICAL_ASSETS.md](projects/BREAKWALL/TECHNICAL_ASSETS.md)：原生能力、插件组合、版本、验收证据与维护风险。
-- [PROMPT_LEAD_V0.5.md](projects/BREAKWALL/PROMPT_LEAD_V0.5.md)：最新修订草案，尚未部署。
-- [PROMPT_LEAD_V0.4.md](projects/BREAKWALL/PROMPT_LEAD_V0.4.md)：当前用户确认部署的 Lead 提示词正文。
+- [PROMPT_LEAD_V0.5.md](projects/BREAKWALL/PROMPT_LEAD_V0.5.md)：用户确认修改 DSH 系统提示词后归档的当前版本正文；运行态逐字一致性尚未独立核验。
+- [PROMPT_LEAD_V0.4.md](projects/BREAKWALL/PROMPT_LEAD_V0.4.md)：前一版本与回退参考。
 - [PROMPT_LEAD_V0.3.md](projects/BREAKWALL/PROMPT_LEAD_V0.3.md)：历史版本与回退参考。
 
 ## 3. 尚未登记的并行工作
