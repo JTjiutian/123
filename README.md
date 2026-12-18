@@ -89,7 +89,9 @@
 - [当前状态](projects/MEDIA_AGENT/STATUS.md)
 - [已采纳决策](projects/MEDIA_AGENT/DECISIONS.md)
 - [技术资产与验证索引](projects/MEDIA_AGENT/TECHNICAL_ASSETS.md)
+- [工作区结构与运行文件索引](projects/MEDIA_AGENT/WORKSPACE_STRUCTURE.md)
+- [S3 工作区流程整改记录（2026-12-19）](projects/MEDIA_AGENT/reports/2026-12-19-s3-workflow-remediation.md)
 - [v1.2 架构与重启验收记录](projects/MEDIA_AGENT/reports/2026-12-18-v1.2-architecture-validation.md)
 - [下载工具项目退役归档](projects/MEDIA_AGENT/records/2026-12-18-download-tools-retirement.md)
 
-该项目维护媒体库专业评估 Agent 的方法、工作区和验收证据。当前 v1.2 架构已冻结，处于低维护待命状态；DSH 是当前运行环境，但项目不归并到 DSH 平台建设或 BREAKWALL。下载工具退役档案仅作为历史记录和经验来源，不代表恢复相关工具或创建下载 Agent。
+该项目维护媒体库整理 Agent 的方法、工作区结构、规则和验收证据。当前基线为 v1.2 单 Agent 架构及 S3 工作区流程整改；纯逻辑干运行已通过，真实文件系统发布/替换/删除行为仍需未来获授权任务验证。DSH 是当前运行环境，但项目不归并到 DSH 平台建设或 BREAKWALL。下载工具退役档案仅作为历史记录和经验来源，不代表恢复相关工具或创建下载 Agent。
