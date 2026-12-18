@@ -81,3 +81,15 @@
 - **执行主 Agent：** 负责理解已交付任务、自主规划和组织执行、协调子 Agent、检查过程并交付可验证结果；不绑定具体模型或平台。
 
 用户保留目标、方向、执行渠道选择、必要授权和最终决策权。不同平台通过各自的系统提示词、记忆、上下文与工具配置落实共同角色定义。角色名称不等同于厂商、模型或客户端；当前由谁承担某个角色属于可变的运行安排，不在全局角色定义中固化。详细规则见 [AGENT_COLLABORATION.md](AGENT_COLLABORATION.md)。
+
+
+## 媒体库整理 Agent 建设与管理（MEDIA_AGENT）
+
+- [项目目标与边界](projects/MEDIA_AGENT/PROJECT.md)
+- [当前状态](projects/MEDIA_AGENT/STATUS.md)
+- [已采纳决策](projects/MEDIA_AGENT/DECISIONS.md)
+- [技术资产与验证索引](projects/MEDIA_AGENT/TECHNICAL_ASSETS.md)
+- [v1.2 架构与重启验收记录](projects/MEDIA_AGENT/reports/2026-12-18-v1.2-architecture-validation.md)
+- [下载工具项目退役归档](projects/MEDIA_AGENT/records/2026-12-18-download-tools-retirement.md)
+
+该项目维护媒体库专业评估 Agent 的方法、工作区和验收证据。当前 v1.2 架构已冻结，处于低维护待命状态；DSH 是当前运行环境，但项目不归并到 DSH 平台建设或 BREAKWALL。下载工具退役档案仅作为历史记录和经验来源，不代表恢复相关工具或创建下载 Agent。
