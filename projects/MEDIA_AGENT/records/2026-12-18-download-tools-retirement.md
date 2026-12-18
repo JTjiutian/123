@@ -1,3 +1,5 @@
+> 公开仓库副本说明：为避免暴露本机 Windows 用户目录名，原档案中的 `C:\Users\Dong` 已统一替换为 `%USERPROFILE%`；其余历史技术内容保留。
+
 # QuarkPlusPlus + Kuake CLI 下载工具项目退役归档与复盘
 
 - 归档日期：2026-12-18
@@ -67,7 +69,7 @@
 - 曾验证：`auth save/status`、`user/list/info`、`download`；支持指定本地目标路径及断点续传缓存。
 - Sintel 正向样本：曾成功下载一个 1,514 字节的字幕文件，SHA-256 与已知值一致。该结果只证明该文件对象在当时可下载，不代表所有夸克云端文件均可下载。
 - Kuake 通过云端文件对象取得下载 URL；如果夸克不为某个 FID 提供可用下载 URL，本地目标路径或断点续传设置无法解决服务端拒绝。
-- 凭证原位置：`C:\Users\Dong\AppData\Roaming\kuake\credentials.json`。该文件已按用户授权删除；本归档不保存凭证内容。
+- 凭证原位置：`%USERPROFILE%\AppData\Roaming\kuake\credentials.json`。该文件已按用户授权删除；本归档不保存凭证内容。
 
 ### 3.3 ROYD-391 失败样本
 
@@ -117,7 +119,7 @@
 
 QuarkPlusPlus 原目录共 46 个文件、3,375,706,945 字节，其中包括程序包、配置、测试下载、日志、8 个 PowerShell 脚本、结果 JSON 和 ZIP；测试下载目录约 3.11 GiB，含 CJOD-528 半成品。
 
-旧兼容路径：`C:\Users\Dong\AppData\Local\QuarkPlusPlus-Pilot`，当时为指向 `H:\AI\tools\QuarkPlusPlus` 的有效 Junction。8 个脚本曾使用该兼容路径定位程序。
+旧兼容路径：`%USERPROFILE%\AppData\Local\QuarkPlusPlus-Pilot`，当时为指向 `H:\AI\tools\QuarkPlusPlus` 的有效 Junction。8 个脚本曾使用该兼容路径定位程序。
 
 Kuake 原目录仅含 `kuake.exe`。认证文件位于用户 Roaming 目录，不在工具目录内。
 
@@ -150,9 +152,9 @@ QuarkPlusPlus 新路径 `--version`、`--help` 成功，但对 ROYD-391 的只�
 | `H:\AI\工作区\媒体库\tools\QuarkPlusPlus` | 24 个文件，31,313,449 B | 不存在 |
 | `H:\AI\tools\KuakeCLI` | 1 个文件，7,101,952 B | 不存在 |
 | `H:\AI\工作区\媒体库\tools\KuakeCLI` | 1 个文件，7,101,952 B | 不存在 |
-| `C:\Users\Dong\AppData\Local\QuarkPlusPlus-Pilot` | 指向旧实体目录的 Junction | 链接对象已删除 |
-| `C:\Users\Dong\AppData\Roaming\kuake\credentials.json` | 1,060 B | 不存在 |
-| 空目录 `C:\Users\Dong\AppData\Roaming\kuake` | 删除凭证后为空 | 不存在 |
+| `%USERPROFILE%\AppData\Local\QuarkPlusPlus-Pilot` | 指向旧实体目录的 Junction | 链接对象已删除 |
+| `%USERPROFILE%\AppData\Roaming\kuake\credentials.json` | 1,060 B | 不存在 |
+| 空目录 `%USERPROFILE%\AppData\Roaming\kuake` | 删除凭证后为空 | 不存在 |
 | `H:\AI\downloads\_staging\ROYD-391-20261218-01` | 7 个文件，26,042 B | 不存在 |
 
 总计删除 **80 个文件、3,421,251,400 字节（约 3.19 GiB）**，另删除 Junction 链接对象及空目录。该数值是清理报告中的文件字节总和，不是单独测量的磁盘可用空间变化。
