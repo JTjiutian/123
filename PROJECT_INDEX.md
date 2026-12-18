@@ -1,6 +1,6 @@
 # 项目索引
 
-- 版本：V1.6
+- 版本：V1.7
 - 更新日期：2026-12-18
 - 用途：帮助新聊天和不同 Agent 判断项目归属、找到权威资料入口。
 - 维护原则：本索引是导航页；各项目的具体事实和进度以对应项目文件为准。
@@ -19,6 +19,7 @@
 |---|---|---|---|---|
 | DSH | 个人 AI 工作平台 / DSH | 进行中；当前优先建设跨模型项目协作底座 | `projects/DSH/` | [项目基准](projects/DSH/PROJECT.md) · [当前状态](projects/DSH/STATUS.md) |
 | BREAKWALL | 破墙计划：Lead Agent 与多 Agent 协作方法 | 进行中；用户已确认修改 Lead V0.5，进入实际使用观察期 | `projects/BREAKWALL/` | [项目目标](projects/BREAKWALL/PROJECT.md) · [当前状态](projects/BREAKWALL/STATUS.md) |
+| MEDIA_AGENT | 媒体库整理 Agent 建设与管理 | 进行中；v1.2 架构冻结，低维护待命，等待真实业务闭环验证 | `projects/MEDIA_AGENT/` | [项目目标](projects/MEDIA_AGENT/PROJECT.md) · [当前状态](projects/MEDIA_AGENT/STATUS.md) |
 
 DSH 项目内部资料：
 
@@ -39,9 +40,19 @@ DSH 项目内部资料：
 - [PROMPT_LEAD_V0.4.md](projects/BREAKWALL/PROMPT_LEAD_V0.4.md)：前一版本与回退参考。
 - [PROMPT_LEAD_V0.3.md](projects/BREAKWALL/PROMPT_LEAD_V0.3.md)：历史版本与回退参考。
 
+
+媒体库整理 Agent 项目资料：
+
+- [PROJECT.md](projects/MEDIA_AGENT/PROJECT.md)：目标、职责、路径和权限边界。
+- [STATUS.md](projects/MEDIA_AGENT/STATUS.md)：A016/A017 进展、当前成熟度和下一阶段条件。
+- [DECISIONS.md](projects/MEDIA_AGENT/DECISIONS.md)：单 Agent 架构、只读评估、v1.2 冻结和下载工具退役决定。
+- [TECHNICAL_ASSETS.md](projects/MEDIA_AGENT/TECHNICAL_ASSETS.md)：当前工具链、A013–A015 技术方法及验收索引。
+- [v1.2 架构与重启验收记录](projects/MEDIA_AGENT/reports/2026-12-18-v1.2-architecture-validation.md)：A016/A017 证据与限制。
+- [下载工具退役归档](projects/MEDIA_AGENT/records/2026-12-18-download-tools-retirement.md)：QuarkPlusPlus + Kuake CLI 的完整历史复盘，已退役，不属于当前活动工具链。
+
 ## 3. 尚未登记的并行工作
 
-截至本索引更新时，本仓库已正式登记 DSH 与破墙计划。其他聊天中可能正在处理独立问题、短期任务或尚未归档的工作；未登记不等于不存在，也不代表它们属于 DSH 或破墙计划。
+截至本索引更新时，本仓库已正式登记 DSH、破墙计划与媒体库整理 Agent 建设与管理。其他聊天中可能正在处理独立问题、短期任务或尚未归档的工作；未登记不等于不存在，也不代表它们属于 DSH 或破墙计划。
 
 对新任务应先判断其实际归属：
 
