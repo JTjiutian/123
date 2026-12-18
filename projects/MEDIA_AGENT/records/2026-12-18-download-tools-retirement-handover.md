@@ -1,3 +1,5 @@
+> 公开仓库副本说明：为避免暴露本机 Windows 用户目录名，原档案中的 `C:\Users\Dong` 已统一替换为 `%USERPROFILE%`；其余历史技术内容保留。
+
 # Agent Management 交接：下载工具项目退役（2026-12-18）
 
 **状态：退役完成。不要恢复或继续引用旧下载工具。**
@@ -6,8 +8,8 @@
 
 - QuarkPlusPlus 0.3.0：旧目录和媒体库工作区迁移副本均已删除。
 - Kuake CLI 1.6.0：旧目录和媒体库工作区迁移副本均已删除。
-- 旧兼容 Junction `C:\Users\Dong\AppData\Local\QuarkPlusPlus-Pilot` 已删除。
-- Kuake 本地凭证 `C:\Users\Dong\AppData\Roaming\kuake\credentials.json` 已删除。
+- 旧兼容 Junction `%USERPROFILE%\AppData\Local\QuarkPlusPlus-Pilot` 已删除。
+- Kuake 本地凭证 `%USERPROFILE%\AppData\Roaming\kuake\credentials.json` 已删除。
 - 指定 ROYD-391 临时目录已删除。
 - 总计删除 80 个文件、3,421,251,400 字节（约 3.19 GiB），另删除 Junction 链接对象及空目录。
 
