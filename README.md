@@ -6,7 +6,7 @@
 
 如果用户提供了本仓库链接、名称，要求依据本仓库开展工作，或当前任务明确属于这里登记的持续项目，即使没有交接档案、没有历史聊天记录，也必须先从本仓库恢复工作区上下文，不得因为缺少交接文档而跳过读取。
 
-**最低启动读取顺序：** `README.md` → `WORKSPACE_PROTOCOL.md` → `AGENT_COLLABORATION.md` → `AI_RESOURCE_EFFICIENCY.md` → `PROJECT_INDEX.md` → 本次任务所属项目的相关资料。读取后再开始调查、委派或实施；不得只凭 README 摘要或模型记忆代替原文。
+**基础必读顺序：** `README.md` → `WORKSPACE_PROTOCOL.md` → `PROJECT_INDEX.md` → 本次任务所属项目的核心资料。先定位项目，再按任务需要读取专项文件；不要求所有 Agent 每次完整读取全部全局文档。
 
 新聊天若要建立持续协作，或当前任务涉及理解用户背景、沟通偏好、需求讨论与方案比较，应同时阅读 `ABOUT_ME.md`。普通的一次性问题可按需读取，不必机械增加上下文。
 
@@ -26,13 +26,17 @@
 
 ## 接手持续项目的读取顺序
 
-1. 阅读本页，了解仓库定位。
-2. 阅读 [WORKSPACE_PROTOCOL.md](WORKSPACE_PROTOCOL.md)，了解工作区资料读取、维护与写回规则。
-3. 阅读 [AGENT_COLLABORATION.md](AGENT_COLLABORATION.md)，了解共同角色定义与协作边界。
-4. 阅读 [AI_RESOURCE_EFFICIENCY.md](AI_RESOURCE_EFFICIENCY.md)，了解资源选择与使用原则。
-5. 阅读 [PROJECT_INDEX.md](PROJECT_INDEX.md)，定位本次任务所属项目。
-6. 阅读目标项目的基准、状态、决策、技术资产和相关专项记录。
-7. 核对现有成果与未完成事项，再执行任务。
+1. 阅读本页，了解仓库定位和入口。
+2. 阅读 [WORKSPACE_PROTOCOL.md](WORKSPACE_PROTOCOL.md)，掌握项目归属、证据、写入权限和安全规则。
+3. 阅读 [PROJECT_INDEX.md](PROJECT_INDEX.md)，定位目标项目。
+4. 阅读该项目的 `PROJECT.md` 与 `STATUS.md`；再按当前任务需要选择 `DECISIONS.md`、`TECHNICAL_ASSETS.md` 和专项报告。
+5. 核对已有成果与当前状态，再开始工作。
+
+按需读取其他全局资料：
+- 涉及 Agent 角色、跨 Agent 协作或任务授权时，阅读 [AGENT_COLLABORATION.md](AGENT_COLLABORATION.md)。
+- 涉及模型选择、工具、Token、额度或资源调度时，阅读 [AI_RESOURCE_EFFICIENCY.md](AI_RESOURCE_EFFICIENCY.md)。
+- 需要理解用户背景、偏好或建立持续协作时，阅读 [ABOUT_ME.md](ABOUT_ME.md)。
+- 与当前任务无关的文件不必机械读取。
 
 新聊天建立持续协作时，建议在阅读 Agent 角色定义后阅读 [ABOUT_ME.md](ABOUT_ME.md)，快速了解用户的一般背景与沟通偏好。画像只提供理解上下文，不是刚性行为清单；用户当前明确表达和具体任务情境优先。普通的一次性问题不必机械读取所有项目资料或画像。一个聊天可以处理多个项目，但必须分别识别归属和资料写回位置。项目归属不明确且会影响正式写入时，不得擅自归类。
 
@@ -62,6 +66,8 @@
 - [第一轮跨 Agent 资料读取测试任务书](projects/DSH/AGENT_READ_TEST.md)
 - [第一轮跨 Agent 资料读取报告](projects/DSH/READ_TEST_01_REPORT.md)
 - [DSH RC4 与 Prompt Inject 正式迁移记录（2026-12-20）](projects/DSH/reports/2026-12-20-dsh-rc4-prompt-inject-migration.md)
+
+当前正式基线：DSH Desktop `0.3.0-rc.4`；Prompt Inject `0.1.9-rc.4`，核心功能、设置页交互及重启恢复验收均已完成。
 
 ### 破墙计划：Lead Agent 与多 Agent 协作方法
 
