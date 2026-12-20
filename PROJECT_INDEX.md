@@ -17,7 +17,7 @@
 
 | 项目代号 | 项目名称 | 当前状态 | 项目目录 | 首要入口 |
 |---|---|---|---|---|
-| DSH | 个人 AI 工作平台 / DSH | 进行中；当前优先建设跨模型项目协作底座 | `projects/DSH/` | [项目基准](projects/DSH/PROJECT.md) · [当前状态](projects/DSH/STATUS.md) |
+| DSH | 个人 AI 工作平台 / DSH | 进行中；DSH RC4 与 Prompt Inject 正式迁移已完成，其他插件兼容性未逐项验收；继续建设跨模型项目协作底座 | `projects/DSH/` | [项目基准](projects/DSH/PROJECT.md) · [当前状态](projects/DSH/STATUS.md) |
 | BREAKWALL | 破墙计划：Lead Agent 与多 Agent 协作方法 | 进行中；用户已确认修改 Lead V0.5，进入实际使用观察期 | `projects/BREAKWALL/` | [项目目标](projects/BREAKWALL/PROJECT.md) · [当前状态](projects/BREAKWALL/STATUS.md) |
 | MEDIA_AGENT | 媒体库整理 Agent 建设与管理 | 进行中；v1.2 + S3 工作区流程整改已完成，真实文件系统发布/删除待授权任务验证 | `projects/MEDIA_AGENT/` | [项目目标](projects/MEDIA_AGENT/PROJECT.md) · [当前状态](projects/MEDIA_AGENT/STATUS.md) |
 
@@ -29,6 +29,7 @@ DSH 项目内部资料：
 - [TECHNICAL_ASSETS.md](projects/DSH/TECHNICAL_ASSETS.md)：已有技术资产、验收索引和不得重复实施的事项。
 - [AGENT_READ_TEST.md](projects/DSH/AGENT_READ_TEST.md)：第一轮跨入口资料读取测试任务书。
 - [READ_TEST_01_REPORT.md](projects/DSH/READ_TEST_01_REPORT.md)：第一轮跨入口资料读取比对报告。
+- [DSH RC4 与 Prompt Inject 正式迁移记录](reports/2026-12-20-dsh-rc4-prompt-inject-migration.md)：正式升级、Prompt Inject 迁移、重启验收、回滚准备与证据边界。
 
 破墙计划项目资料：
 
