@@ -10,6 +10,8 @@
 
 不是全面扩张 DSH 功能，而是先建立跨模型共享项目状态的最小可用机制。平台选型仍开放，GitHub 仓库 `JTjiutian/123` 已作为当前项目资料库试点。
 
+**最新已完成里程碑（2026-12-20）：** 正式 DSH Desktop 已升级到 `0.3.0-rc.4`，活动 `desktop` Profile 的 Prompt Inject 已更新到 `0.1.9-rc.4`；插件核心注入、设置页显示与交互、模板持久化和重启恢复均通过。该迁移不改变 DSH 长期优先级，详细记录见 [RC4 与 Prompt Inject 正式迁移记录](reports/2026-12-20-dsh-rc4-prompt-inject-migration.md)。
+
 ## 已完成 / 已验收
 
 - DSH GO Provider 迁移：DeepSeek、智谱 GLM、Gemini 均已接入并由用户确认；Trae 已排除。Ollama 不作为手机端独立 LAN Provider，当前通过 DSH Remote 使用桌面端本地模型。
@@ -95,10 +97,14 @@
 
 ## 2026-12-20：DSH RC4 与 Prompt Inject 正式迁移完成
 
-- 用户提供的正式迁移报告确认：DSH Desktop 已由 `0.2.2-rc.5` 升级至 `0.3.0-rc.4`，活动 `desktop` Profile 的 Prompt Inject 已由 `0.1.8` 更新至 `0.1.9-rc.4`。
-- 正式桌面端已启动并完成重启复验；用户确认实际会话注入成功，并于后续确认 Prompt Inject 测试完成、冗余文件已清理。
-- 本次迁移只覆盖宿主与 Prompt Inject。其他插件未换版，因此不在本次 RC4 迁移验收范围内；E3 涉及的两个子代理插件未部署。
-- 回滚介质与备份已准备并在本机留存，但完整恢复演练尚未执行。
-- 用户自测后的最终模板/模式分配状态未再次核对；此前已将全局默认恢复为「不注入」，保留原有 Lead 分配。
-- 缓存处理方式已补充：隔离预演用 `pnpm fetch --ignore-scripts` 生成 `not-built` 条目；本地 Python 脚本逐个核验 SHA-512、复制缺失缓存文件，并将该依赖的 `not-built` 条目追加到正式 pnpm SQLite `package_index`，保留并核验原 `built` 条目。正式 Profile 随后完成离线锁生成和冻结锁安装，报告记录下载数为 0。详见技术资产及迁移记录。
-- 详细迁移过程、验收边界和遗留事项见 [正式迁移记录](reports/2026-12-20-dsh-rc4-prompt-inject-migration.md)。
+- 正式 DSH Desktop：由 `0.2.2-rc.5` 更新至 `0.3.0-rc.4`；活动 `desktop` Profile 的 Prompt Inject：由 `0.1.8` 更新至 `0.1.9-rc.4`。
+- Prompt Inject 整体验收完成：插件加载、模板保存与重启恢复、会话注入对照、设置页显示及交互均通过。启用模板时测试文本注入一次，禁用时注入零次；设置页模板列表、选择、启用/禁用、保存和重新进入后的状态恢复均通过。用户确认实际会话成功。
+- 本次范围仅为 DSH 宿主与 Prompt Inject；其他插件未换版，不属于本次迁移验收范围。E3 涉及的两个子代理插件未部署。
+- E1b 隔离缓存通过只包含一个 GitHub 依赖的最小锁文件执行 `pnpm fetch --ignore-scripts` 生成；仅对锁定 commit 归档发起一次 GET，验证原锁 integrity 后写入隔离 store，不安装插件、不运行生命周期脚本、不写正式 Profile 或共享 store。
+- 正式共享缓存使用本地 Python 3.13.15 脚本 `seed-offline-cache.py` 补齐；脚本 SHA-256：`D08FBABC7A8E806AF86EAABDEA34D36C825DE217B9A2B9130E08498E130BD09E`。脚本逐个校验缓存文件 SHA-512，只复制缺失文件，再直接向 pnpm SQLite `index.db` 的 `package_index` 追加目标依赖的 `not-built` 项，并核对原 `built` 键未变化。
+- SQLite 写入使用 `BEGIN IMMEDIATE` 和 Python `sqlite3` 事务，异常时数据库写入回滚；但正式 `index.db` 修改前没有单独备份，复制到磁盘的缓存文件不受 SQLite 事务回滚保护。完整实现细节见 [技术资产](TECHNICAL_ASSETS.md) 和 [迁移报告](reports/2026-12-20-dsh-rc4-prompt-inject-migration.md)。
+- 正式 Profile 后续完成离线锁生成和冻结锁安装，报告记录下载数为 0；锁文件结果与 E2 预演一致，仅替换 Prompt Inject 对应的 10 行。
+- 验收时将全局默认恢复为「不注入」，保留原有 Lead 分配；用户后续自测的模板和模式分配未被清理操作改动。
+- 清理状态：5 个实验目录和 5 份中间文件已移出工作区，集中存放于本机归档 `DSH-RC4-test-archive-20261220-192918`。工作区保留迁移报告、验收记录、锁文件差异、新旧安装介质和正式回滚备份；历史 QA 事故现场保持原位。
+- 完整回滚恢复演练尚未执行；这是回滚准备的证据边界，不影响本次已完成的迁移与插件验收。
+- 本记录依据用户提供的迁移报告及后续补充确认，非本次 GitHub 写入时对本机环境的独立审计。
