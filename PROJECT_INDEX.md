@@ -17,7 +17,7 @@
 
 | 项目代号 | 项目名称 | 当前状态 | 项目目录 | 首要入口 |
 |---|---|---|---|---|
-| DSH | 个人 AI 工作平台 / DSH | 进行中；正式基线 DSH `0.3.0-rc.4` / Prompt Inject `0.1.9-rc.4`，迁移及插件整体验收完成；长期重点仍为跨模型项目协作底座 | `projects/DSH/` | [项目基准](projects/DSH/PROJECT.md) · [当前状态](projects/DSH/STATUS.md) |
+| DSH | 个人 AI 工作平台 / DSH | 进行中；正式基线 DSH `0.3.0-rc.4` / Prompt Inject `0.1.9-rc.4`，宿主与 Prompt Inject 迁移验收完成；长期重点仍为跨模型项目协作底座 | `projects/DSH/` | [项目基准](projects/DSH/PROJECT.md) · [当前状态](projects/DSH/STATUS.md) |
 | BREAKWALL | 破墙计划：Lead Agent 与多 Agent 协作方法 | 进行中；用户已确认修改 Lead V0.5，进入实际使用观察期 | `projects/BREAKWALL/` | [项目目标](projects/BREAKWALL/PROJECT.md) · [当前状态](projects/BREAKWALL/STATUS.md) |
 | MEDIA_AGENT | 媒体库整理 Agent 建设与管理 | 进行中；v1.2 + S3 工作区流程整改已完成，真实文件系统发布/删除待授权任务验证 | `projects/MEDIA_AGENT/` | [项目目标](projects/MEDIA_AGENT/PROJECT.md) · [当前状态](projects/MEDIA_AGENT/STATUS.md) |
 
