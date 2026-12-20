@@ -80,4 +80,4 @@ DSH 项目内部资料：
 
 ## 5. 使用提醒
 
-新聊天或新 Agent 接手持续项目时，应先阅读根目录 `README.md`、`WORKSPACE_PROTOCOL.md`、`AGENT_COLLABORATION.md`、`AI_RESOURCE_EFFICIENCY.md` 和本索引，再读取目标项目资料。若项目未登记、目录不存在或资料不足，应明确报告缺口；不得凭空补造项目历史。
+新聊天或新 Agent 接手持续项目时，基础读取顺序为根目录 `README.md` → `WORKSPACE_PROTOCOL.md` → 本索引 → 目标项目的 `PROJECT.md` 与 `STATUS.md`。再按任务需要读取 `DECISIONS.md`、`TECHNICAL_ASSETS.md` 和专项报告；涉及 Agent 角色/协作/授权时再读 `AGENT_COLLABORATION.md`，涉及模型、工具、Token、额度或资源调度时再读 `AI_RESOURCE_EFFICIENCY.md`。不要求机械读取所有全局文档。若项目未登记、目录不存在或资料不足，应明确报告缺口；不得凭空补造项目历史。
