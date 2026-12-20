@@ -61,6 +61,7 @@
 - [已有技术资产](projects/DSH/TECHNICAL_ASSETS.md)
 - [第一轮跨 Agent 资料读取测试任务书](projects/DSH/AGENT_READ_TEST.md)
 - [第一轮跨 Agent 资料读取报告](projects/DSH/READ_TEST_01_REPORT.md)
+- [DSH RC4 与 Prompt Inject 正式迁移记录（2026-12-20）](projects/DSH/reports/2026-12-20-dsh-rc4-prompt-inject-migration.md)
 
 ### 破墙计划：Lead Agent 与多 Agent 协作方法
 
