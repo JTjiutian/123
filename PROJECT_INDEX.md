@@ -29,7 +29,7 @@ DSH 项目内部资料：
 - [TECHNICAL_ASSETS.md](projects/DSH/TECHNICAL_ASSETS.md)：已有技术资产、验收索引和不得重复实施的事项。
 - [AGENT_READ_TEST.md](projects/DSH/AGENT_READ_TEST.md)：第一轮跨入口资料读取测试任务书。
 - [READ_TEST_01_REPORT.md](projects/DSH/READ_TEST_01_REPORT.md)：第一轮跨入口资料读取比对报告。
-- [DSH RC4 与 Prompt Inject 正式迁移记录](reports/2026-12-20-dsh-rc4-prompt-inject-migration.md)：正式升级、Prompt Inject 迁移、重启验收、回滚准备与证据边界。
+- [DSH RC4 与 Prompt Inject 正式迁移记录](projects/DSH/reports/2026-12-20-dsh-rc4-prompt-inject-migration.md)：正式升级、Prompt Inject 迁移、重启验收、回滚准备与证据边界。
 
 破墙计划项目资料：
 
